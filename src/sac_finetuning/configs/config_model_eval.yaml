@@ -1,0 +1,13 @@
+evaluation:
+  model: facebook/bart-base # example
+  base_model: ibm-granite/granite-3.2-8b-instruct-preview
+  finetuned_model: /data/models/v1-augmented-fixed/granite-3.2-8b-instruct-preview-2025-02-25-09-40-24/checkpoint-13800/
+  test_set: /data/dataset
+  prediction_path: /data/eval/model
+  return_dataframe: False
+  standardise: False
+  predicted_key: predicted
+  info_to_add: [atom, support_material] #, synthesis_method] #, catalyzed_reaction, catalysis_type]
+  output: synthesis_procedure
+  identifier: augmented/base
+  batch_size: 32
